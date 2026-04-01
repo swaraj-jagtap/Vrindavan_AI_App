@@ -1,0 +1,28 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/*
+Disallow: /api
+Disallow: /api/*
+Allow: /public
+
+Sitemap: https://vrindavan-garden.ai/sitemap.xml
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Crawl delay for all bots
+Crawl-delay: 1
+
+# Request rate for Googlebot
+User-agent: Googlebot
+Crawl-delay: 0

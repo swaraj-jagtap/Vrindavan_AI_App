@@ -1,0 +1,35 @@
+Contact: security@vrindavangarden.ai
+Expires: 2025-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://vrindavan-garden.ai/.well-known/security.txt
+
+# Security Contact
+# For reporting security vulnerabilities, please email: security@vrindavangarden.ai
+# Please do not publicly disclose vulnerabilities before we've had a chance to patch them.
+
+# Responsible Disclosure
+We appreciate responsible disclosure and will:
+- Acknowledge receipt of your report within 48 hours
+- Provide updates on our progress at least weekly
+- Publicly credit you (unless you request otherwise)
+- Work with you to resolve the issue
+
+# Scope
+This security policy applies to:
+- vrindavan-garden.ai
+- All subdomains
+- Our APIs and services
+
+# Security Headers
+We implement:
+- Content Security Policy
+- HSTS (HTTP Strict-Transport-Security)
+- X-Content-Type-Options
+- X-Frame-Options
+- X-XSS-Protection
+
+# Bug Bounty
+We do not currently have a formal bug bounty program, but we greatly appreciate security researchers reporting vulnerabilities responsibly.
+
+# PGP Key
+Not currently available, but can be provided upon request.

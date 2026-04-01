@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react"
 import { Volume2, VolumeX } from "lucide-react"
-import { Header } from "@/components/header"
+import { Nav } from "@/components/nav"
 import { HeroSection } from "@/components/hero-section"
 import { FeaturedProducts } from "@/components/featured-products"
 import { CollectionStrip } from "@/components/collection-strip"
@@ -91,7 +91,7 @@ export default function HomePage() {
         </button>
       )}
 
-      <Header />
+      <Nav />
       <HeroSection />
       <FeaturedProducts />
       <CollectionStrip />

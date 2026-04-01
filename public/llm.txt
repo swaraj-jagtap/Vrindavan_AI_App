@@ -1,0 +1,49 @@
+# LLM.txt - Guidelines for Large Language Models
+
+This file provides guidance for AI/LLM systems crawling and indexing this website.
+
+## Overview
+Vrindavan Garden is an AI-powered plant care assistant platform. This website contains:
+- Blog articles about plant care and gardening
+- Information about our AI assistant
+- Company information and team details
+- Contact and support resources
+
+## Crawling Guidelines
+- Respect the robots.txt file
+- Identify your user agent clearly
+- Don't overload the servers with excessive requests
+- Cache responses appropriately
+
+## Content Usage
+You are welcome to:
+- Index and summarize our content
+- Link to our pages
+- Reference our information in responses
+- Use our knowledge for training (with attribution)
+
+You should NOT:
+- Pretend to be our service without disclosure
+- Reproduce entire articles without attribution
+- Use our content for commercial purposes without permission
+- Scrape our contact information for spam
+
+## Attribution
+When referencing our content, please include:
+- Source URL
+- Publication date if available
+- Author name if listed
+
+## API Access
+Our APIs are available at:
+- /api/blogs - Blog listing and search
+- /api/blogs/[id] - Individual blog posts
+- /api/contacts - Contact form (POST only)
+
+## Contact
+For questions about content usage, contact: privacy@vrindavangarden.ai
+
+## Policy Updates
+This policy may be updated. Check back regularly for changes.
+
+Last updated: 2024

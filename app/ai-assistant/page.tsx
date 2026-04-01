@@ -1,7 +1,7 @@
 "use client";
 export const dynamic = 'force-dynamic';
 
-import { useState, useRef, useEffect, ChangeEvent } from "react"; // Added ChangeEvent
+import { useState, useRef, useEffect, ChangeEvent } from "react"
 import {
   Loader2,
   Send,
@@ -12,10 +12,11 @@ import {
   MessageCircle,
   X,
   ArrowLeft,
-  ImageIcon, // <-- ADDED
+  ImageIcon,
 } from "lucide-react";
+import { Nav } from "@/components/nav"
 import Link from "next/link";
-import LivePlant from "./LivePlant"; // Make sure this is in the same folder
+import LivePlant from "./LivePlant";
 
 type Message = {
   sender: "user" | "ai";
@@ -162,7 +163,8 @@ export default function AIAssistantPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-green-50 via-emerald-50 to-white flex flex-col items-center relative">
-      <div className="w-full max-w-3xl flex flex-col bg-white/80 backdrop-blur-md border border-green-100 rounded-3xl shadow-xl h-[calc(100vh-5rem)] mt-6 overflow-hidden">
+      <Nav />
+      <div className="w-full max-w-3xl flex flex-col bg-white/80 backdrop-blur-md border border-green-100 rounded-3xl shadow-xl h-[calc(100vh-5rem)] mt-28 overflow-hidden">
         
         {/* Header with Back Button */}
         <div className="relative flex items-center justify-center gap-3 py-4 border-b border-green-100 bg-gradient-to-r from-green-100 to-emerald-100">

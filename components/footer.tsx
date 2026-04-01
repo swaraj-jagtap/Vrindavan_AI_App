@@ -7,25 +7,22 @@ export function Footer() {
 
   const footerLinks = {
     Explore: [
-      { name: "Indoor Plants", href: "#" },
-      { name: "Outdoor Plants", href: "#" },
-      { name: "Flowering Plants", href: "#" },
-      { name: "Succulents", href: "#" },
-      { name: "Planters & Pots", href: "#" },
+      { name: "AI Assistant", href: "/ai-assistant" },
+      { name: "Blog", href: "/blog" },
+      { name: "About Us", href: "/about" },
+      { name: "Contact", href: "/contact" },
     ],
-    About: [
-      { name: "Our Story", href: "#" },
-      { name: "Sustainability", href: "#" },
-      { name: "Customer Stories", href: "#" },
-      { name: "Gallery", href: "#" },
-      { name: "Blog", href: "#" },
+    Company: [
+      { name: "Our Story", href: "/about" },
+      { name: "Blog", href: "/blog" },
+      { name: "Contact Us", href: "/contact" },
+      { name: "Admin", href: "/admin" },
     ],
-    Support: [
-      { name: "Plant Care Guide", href: "#" },
-      { name: "FAQ", href: "#" },
-      { name: "Return Policy", href: "#" },
-      { name: "Terms & Conditions", href: "#" },
-      { name: "Privacy Policy", href: "#" },
+    Legal: [
+      { name: "Plant Care Guide", href: "/blog" },
+      { name: "Privacy Policy", href: "/privacy" },
+      { name: "Terms & Conditions", href: "/terms" },
+      { name: "Security", href: "/.well-known/security.txt" },
     ],
   }
 
@@ -111,13 +108,13 @@ export function Footer() {
           <div className="flex flex-col sm:flex-row items-center space-y-2 sm:space-y-0 sm:space-x-6 text-sm text-neutral-500 text-center">
             <p>&copy; {currentYear} Vrindavan Garden Center. All rights reserved.</p>
             <div className="flex space-x-6">
-              <a href="#" className="hover:text-green-700 transition-colors">
+              <a href="/privacy" className="hover:text-green-700 transition-colors">
                 Privacy Policy
               </a>
-              <a href="#" className="hover:text-green-700 transition-colors">
+              <a href="/terms" className="hover:text-green-700 transition-colors">
                 Terms of Service
               </a>
-              <a href="#" className="hover:text-green-700 transition-colors">
+              <a href="/contact" className="hover:text-green-700 transition-colors">
                 Contact
               </a>
             </div>
